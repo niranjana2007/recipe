@@ -1,0 +1,220 @@
+@use "bootstrap/scss/bootstrap" as *;
+
+/* =====================
+   THEME VARIABLES
+===================== */
+:root {
+  --bg-start: #fee0f5;
+  --bg-mid: #877bc5;
+  --bg-end: #964bdc;
+
+  --card-bg: rgba(255, 255, 255, 0.85);
+  --text-main: #2b2b2b;
+  --text-muted: #5f5f6e;
+
+  --accent: #964bdc;
+  --accent-soft: #b8aaf0;
+  --border-soft: rgba(0, 0, 0, 0.08);
+}
+
+/* =====================
+   GLOBAL
+===================== */
+body {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    var(--bg-start),
+    var(--bg-mid),
+    var(--bg-end)
+  );
+  color: var(--text-main);
+  font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+/* =====================
+   NAVBAR
+===================== */
+.navbar-custom {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.brand {
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.5px;
+}
+
+/* =====================
+   TAGS / FILTERS
+===================== */
+.tags-container {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.tag-btn {
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.85rem;
+  border: 1px solid var(--border-soft);
+  background: #ffffff;
+  color: var(--text-muted);
+  transition: all 0.2s ease;
+}
+
+.tag-btn:hover {
+  background: var(--accent-soft);
+  color: #fff;
+}
+
+.tag-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  box-shadow: 0 8px 20px rgba(150, 75, 220, 0.25);
+}
+
+/* =====================
+   RECIPE CARD
+===================== */
+.card.recipe {
+  background: var(--card-bg);
+  border-radius: 16px;
+  border: 1px solid var(--border-soft);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card.recipe:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.card.recipe img {
+  height: 190px;
+  object-fit: cover;
+}
+
+.card.recipe .card-body .title {
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.card.recipe .card-body .meta {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+/* Make entire card clickable */
+.card-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =====================
+   RECIPE DETAIL PAGE
+===================== */
+.recipe-hero {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  padding: 1rem;
+  border: 1px solid var(--border-soft);
+}
+
+.recipe-hero img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* =====================
+   BADGES / TAGS
+===================== */
+.badge-tag {
+  background: var(--accent-soft);
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.35rem 0.7rem;
+  font-size: 0.75rem;
+}
+
+/* =====================
+   CARDS (GLOBAL)
+===================== */
+.card {
+  background: var(--card-bg);
+  border-radius: 14px;
+  border: 1px solid var(--border-soft);
+  color: var(--text-main);
+}
+
+/* =====================
+   FOOTER
+===================== */
+.site-footer {
+  margin-top: 3rem;
+  padding: 1.5rem 0;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-soft);
+  background: rgba(255, 255, 255, 0.6);
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (min-width: 992px) {
+  .recipe-steps {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+  }
+
+  .recipe-steps .left,
+  .recipe-steps .right {
+    flex: 1;
+  }
+}
+
+/* TAGS CONTAINER – CLEAN ONE ROW */
+.tags-container {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.5rem 0;
+  max-width: 100%;
+  scrollbar-width: none; /* Firefox */
+}
+
+.tags-container::-webkit-scrollbar {
+  display: none; /* Chrome */
+}
+
+/* TAG BUTTON */
+.tag-btn {
+  white-space: nowrap;
+  border-radius: 999px;
+  padding: 0.35rem 0.8rem;
+  font-size: 0.8rem;
+  background: rgba(255,255,255,0.35);
+  border: none;
+  color: #3a3a3a;
+  transition: all 0.2s ease;
+}
+
+.tag-btn:hover {
+  background: #877bc5;
+  color: white;
+}
+
+.tag-btn.active {
+  background: #964bdc;
+  color: white;
+}
