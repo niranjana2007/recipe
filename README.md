@@ -114,21 +114,6 @@ Visit 👉 [http://localhost:4200](http://localhost:4200)
 | `auth-guard.ts`          | Route Protection                        |
 | `recipe-card.ts`         | Displays Recipes with Bootstrap Cards   |
 
----
-
-## 🌐 Live Demo
-
-🔹 [Demo 1 (Firebase)](https://cookbook-angular.web.app)
-🔹 [Demo 2 (Custom Domain)](https://cookbook.intesab.live)
-
----
-
-## 👨‍💻 Developed By
-
-**Ansari Intesab** Just for assignment. + with help of Ai
-© 2025 – All Rights Reserved
-
----
 
 ## 🏁 Notes (For Evaluation)
 
@@ -143,8 +128,6 @@ Visit 👉 [http://localhost:4200](http://localhost:4200)
 
   * DummyJSON API is mock-based (non-persistent)
   * AuthGuard implementation is minimal (demo purpose)
-
----
-
-⭐ **If you like this project, give it a star on GitHub!**
-[👉 Visit Repository](https://github.com/ansari-in/angulat-cook-book)
+ 
+  * Created with reference from authorised opensource projects.
+ 
